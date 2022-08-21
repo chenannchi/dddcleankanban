@@ -1,7 +1,7 @@
 package ntut.csie.sslab.kanban.myboard.usecase;
 
+import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardInput;
-import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardOutput;
 import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardUseCase;
 import org.junit.jupiter.api.Test;
 
@@ -20,7 +20,7 @@ public class CreateMyBoardUseCaseTest {
         input.setBoardId(UUID.randomUUID().toString());
         input.setName("Scrum board");
 
-        CreateMyBoardOutput output = createMyBoardUseCase.execute(input);
+        CqrsOutput output = createMyBoardUseCase.execute(input);
 
         assertNotNull(output.getId());
     }

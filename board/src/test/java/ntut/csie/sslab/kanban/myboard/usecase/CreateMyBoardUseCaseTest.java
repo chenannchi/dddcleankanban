@@ -1,5 +1,8 @@
 package ntut.csie.sslab.kanban.myboard.usecase;
 
+import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardInput;
+import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardOutput;
+import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardUseCase;
 import org.junit.jupiter.api.Test;
 
 import java.util.UUID;

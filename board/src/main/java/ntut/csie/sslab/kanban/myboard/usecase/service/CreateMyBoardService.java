@@ -22,6 +22,7 @@ public class CreateMyBoardService implements CreateMyBoardUseCase {
         MyBoard board = new MyBoard(input.getTeamId(), input.getBoardId(), input.getName());
 
         repository.save(board);
+        domainEventBus.postAll(board);
 
         return CqrsOutput.create().setId(board.getBoardId());
     }

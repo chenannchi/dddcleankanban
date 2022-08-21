@@ -8,13 +8,15 @@ import org.junit.jupiter.api.Test;
 import java.util.UUID;
 
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class CreateMyBoardUseCaseTest {
 
     @Test
     public void create_myboard_use_case(){
 
-        CreateMyBoardUseCase createMyBoardUseCase = new CreateMyBoardUseCase();
+        MyBoardRepository repository = new MyBoardRepository();
+        CreateMyBoardUseCase createMyBoardUseCase = new CreateMyBoardUseCase(repository);
         CreateMyBoardInput input = new CreateMyBoardInput();
         input.setTeamId(UUID.randomUUID().toString());
         input.setBoardId(UUID.randomUUID().toString());
@@ -23,5 +25,6 @@ public class CreateMyBoardUseCaseTest {
         CqrsOutput output = createMyBoardUseCase.execute(input);
 
         assertNotNull(output.getId());
+        assertTrue(repository.findById(output.getId()).isPresent());
     }
 }

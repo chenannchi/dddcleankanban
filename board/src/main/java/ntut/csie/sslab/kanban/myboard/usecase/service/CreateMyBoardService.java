@@ -1,5 +1,6 @@
 package ntut.csie.sslab.kanban.myboard.usecase.service;
 
+import ntut.csie.sslab.ddd.usecase.DomainEventBus;
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myboard.entity.MyBoard;
 import ntut.csie.sslab.kanban.myboard.usecase.port.in.create.CreateMyBoardInput;
@@ -9,8 +10,11 @@ import ntut.csie.sslab.kanban.myboard.usecase.port.out.MyBoardRepository;
 public class CreateMyBoardService implements CreateMyBoardUseCase {
 
     private final MyBoardRepository repository;
-    public CreateMyBoardService(MyBoardRepository repository) {
+    private final DomainEventBus domainEventBus;
+
+    public CreateMyBoardService(MyBoardRepository repository, DomainEventBus domainEventBus) {
         this.repository = repository;
+        this.domainEventBus = domainEventBus;
     }
 
     @Override

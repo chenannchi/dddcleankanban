@@ -1,6 +1,7 @@
 package ntut.csie.sslab.kanban.myboard.entity;
 
 import ntut.csie.sslab.ddd.model.AggregateRoot;
+import ntut.csie.sslab.kanban.myboard.entity.event.MyBoardCreated;
 
 public class MyBoard extends AggregateRoot<String> {
     private String teamId;
@@ -12,6 +13,8 @@ public class MyBoard extends AggregateRoot<String> {
         this.teamId = teamId;
         this.boardId = boardId;
         this.name = name;
+
+        addDomainEvent(new MyBoardCreated(teamId, boardId, name));
 
     }
 

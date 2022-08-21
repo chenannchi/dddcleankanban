@@ -1,9 +1,9 @@
 package ntut.csie.sslab.kanban.myboard.usecase;
 
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
-import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardInput;
-import ntut.csie.sslab.kanban.myboard.usecase.create.CreateMyBoardService;
-import ntut.csie.sslab.kanban.myboard.usecase.create.MyBoardRepository;
+import ntut.csie.sslab.kanban.myboard.usecase.port.in.create.CreateMyBoardInput;
+import ntut.csie.sslab.kanban.myboard.usecase.port.out.MyBoardRepository;
+import ntut.csie.sslab.kanban.myboard.usecase.service.CreateMyBoardService;
 import org.junit.jupiter.api.Test;
 
 import java.util.UUID;

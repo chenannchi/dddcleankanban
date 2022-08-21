@@ -1,7 +1,10 @@
-package ntut.csie.sslab.kanban.myboard.usecase.create;
+package ntut.csie.sslab.kanban.myboard.usecase.service;
 
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myboard.entity.MyBoard;
+import ntut.csie.sslab.kanban.myboard.usecase.port.in.create.CreateMyBoardInput;
+import ntut.csie.sslab.kanban.myboard.usecase.port.in.create.CreateMyBoardUseCase;
+import ntut.csie.sslab.kanban.myboard.usecase.port.out.MyBoardRepository;
 
 public class CreateMyBoardService implements CreateMyBoardUseCase {
 

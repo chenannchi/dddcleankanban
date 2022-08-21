@@ -1,4 +1,4 @@
-package ntut.csie.sslab.kanban.myboard.usecase.create;
+package ntut.csie.sslab.kanban.myboard.usecase.port.out;
 
 import ntut.csie.sslab.kanban.myboard.entity.MyBoard;
 

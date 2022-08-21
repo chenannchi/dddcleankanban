@@ -1,5 +1,6 @@
 package ntut.csie.sslab.kanban.myboard.entity;
 
+import ntut.csie.sslab.kanban.myboard.entity.event.MyBoardCreated;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

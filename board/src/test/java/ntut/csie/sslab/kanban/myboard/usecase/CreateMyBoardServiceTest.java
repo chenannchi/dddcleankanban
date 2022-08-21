@@ -2,6 +2,8 @@ package ntut.csie.sslab.kanban.myboard.usecase;
 
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myboard.usecase.port.in.create.CreateMyBoardInput;
+import ntut.csie.sslab.kanban.myboard.usecase.port.in.create.CreateMyBoardUseCase;
+import ntut.csie.sslab.kanban.myboard.adapter.out.repository.MyBoardInMemoryRepository;
 import ntut.csie.sslab.kanban.myboard.usecase.port.out.MyBoardRepository;
 import ntut.csie.sslab.kanban.myboard.usecase.service.CreateMyBoardService;
 import org.junit.jupiter.api.Test;
@@ -16,8 +18,8 @@ public class CreateMyBoardServiceTest {
     @Test
     public void create_myboard_use_case(){
 
-        MyBoardRepository repository = new MyBoardRepository();
-        CreateMyBoardService createMyBoardService = new CreateMyBoardService(repository);
+        MyBoardRepository repository = new MyBoardInMemoryRepository();
+        CreateMyBoardUseCase createMyBoardService = new CreateMyBoardService(repository);
         CreateMyBoardInput input = new CreateMyBoardInput();
         input.setTeamId(UUID.randomUUID().toString());
         input.setBoardId(UUID.randomUUID().toString());

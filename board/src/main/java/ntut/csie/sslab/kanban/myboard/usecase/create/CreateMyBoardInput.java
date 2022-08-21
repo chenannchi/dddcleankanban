@@ -1,6 +1,8 @@
 package ntut.csie.sslab.kanban.myboard.usecase.create;
 
-public class CreateMyBoardInput {
+import ntut.csie.sslab.ddd.usecase.Input;
+
+public class CreateMyBoardInput implements Input {
     private String teamId;
     private String boardId;
     private String name;

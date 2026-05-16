@@ -5,7 +5,7 @@ import ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create.CreateMyWorkflow
 import ntut.csie.sslab.kanban.myworkflow.usecase.service.CreateMyWorkflowService;
 
 
-import ntut.csie.sslab.kanban.myworkflow.usecase.port.out.MyWorkflowRepository;
+import ntut.csie.sslab.kanban.myworkflow.adapter.out.repository.MyWorkflowInMemoryRepository;
 import org.junit.jupiter.api.Test;
 
 import java.util.UUID;
@@ -16,7 +16,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 public class CreateMyWorkflowServiceTest {
     @Test
     public void create_myworkflow_use_case(){
-        MyWorkflowRepository repository = new MyWorkflowRepository();
+        MyWorkflowInMemoryRepository repository = new MyWorkflowInMemoryRepository();
         CreateMyWorkflowService createMyWorkflowService = new CreateMyWorkflowService(repository);
         CreateMyWorkflowInput input = new CreateMyWorkflowInput();
 

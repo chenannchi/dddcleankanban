@@ -3,11 +3,11 @@ package ntut.csie.sslab.kanban.myworkflow.usecase.service;
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myworkflow.entity.MyWorkflow;
 import ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create.CreateMyWorkflowInput;
-import ntut.csie.sslab.kanban.myworkflow.usecase.port.out.MyWorkflowRepository;
+import ntut.csie.sslab.kanban.myworkflow.adapter.out.repository.MyWorkflowInMemoryRepository;
 
 public class CreateMyWorkflowService {
-    private final MyWorkflowRepository repository;
-    public CreateMyWorkflowService(MyWorkflowRepository repository) {
+    private final MyWorkflowInMemoryRepository repository;
+    public CreateMyWorkflowService(MyWorkflowInMemoryRepository repository) {
         this.repository = repository;
     }
 

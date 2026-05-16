@@ -12,6 +12,7 @@ public class CreateMyWorkflowUseCase {
 
     public CqrsOutput execute(CreateMyWorkflowInput input) {
         MyWorkflow myWorkflow = new MyWorkflow(input.getBoardId(), input.getWorkflowId(), input.getName());
+        repository.save(myWorkflow);
         return CqrsOutput.create().setId(myWorkflow.getWorkflowId());
     }
 }

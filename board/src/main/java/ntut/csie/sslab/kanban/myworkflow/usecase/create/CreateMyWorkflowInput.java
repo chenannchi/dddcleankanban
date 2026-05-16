@@ -1,0 +1,30 @@
+package ntut.csie.sslab.kanban.myworkflow.usecase.create;
+
+public class CreateMyWorkflowInput {
+    private String boardId;
+    private String workflowId;
+    private String name;
+
+    public void setBoardId(String boardId) {
+        this.boardId = boardId;
+    }
+
+    public String getBoardId() {
+        return boardId;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+    public String getName() {
+        return name;
+    }
+
+    public void setWorkflowId(String workflowId) {
+        this.workflowId = workflowId;
+    }
+
+    public String getWorkflowId() {
+        return workflowId;
+    }
+}

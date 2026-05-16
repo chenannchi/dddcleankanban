@@ -1,10 +1,11 @@
 package ntut.csie.sslab.kanban.myworkflow.usecase;
 
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
-import ntut.csie.sslab.kanban.myworkflow.usecase.create.CreateMyWorkflowInput;
-import ntut.csie.sslab.kanban.myworkflow.usecase.create.CreateMyWorkflowService;
+import ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create.CreateMyWorkflowInput;
+import ntut.csie.sslab.kanban.myworkflow.usecase.service.CreateMyWorkflowService;
 
 
+import ntut.csie.sslab.kanban.myworkflow.usecase.port.out.MyWorkflowRepository;
 import org.junit.jupiter.api.Test;
 
 import java.util.UUID;

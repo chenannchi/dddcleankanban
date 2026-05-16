@@ -1,4 +1,4 @@
-package ntut.csie.sslab.kanban.myworkflow.usecase;
+package ntut.csie.sslab.kanban.myworkflow.usecase.port.out;
 
 import ntut.csie.sslab.kanban.myworkflow.entity.MyWorkflow;
 

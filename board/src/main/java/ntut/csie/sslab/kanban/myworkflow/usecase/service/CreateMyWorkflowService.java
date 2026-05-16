@@ -1,8 +1,9 @@
-package ntut.csie.sslab.kanban.myworkflow.usecase.create;
+package ntut.csie.sslab.kanban.myworkflow.usecase.service;
 
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myworkflow.entity.MyWorkflow;
-import ntut.csie.sslab.kanban.myworkflow.usecase.MyWorkflowRepository;
+import ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create.CreateMyWorkflowInput;
+import ntut.csie.sslab.kanban.myworkflow.usecase.port.out.MyWorkflowRepository;
 
 public class CreateMyWorkflowService {
     private final MyWorkflowRepository repository;

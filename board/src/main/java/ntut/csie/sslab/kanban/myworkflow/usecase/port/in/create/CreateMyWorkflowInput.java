@@ -1,4 +1,4 @@
-package ntut.csie.sslab.kanban.myworkflow.usecase.create;
+package ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create;
 
 import ntut.csie.sslab.ddd.usecase.Input;
 

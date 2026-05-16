@@ -1,6 +1,8 @@
 package ntut.csie.sslab.kanban.myworkflow.usecase.create;
 
-public class CreateMyWorkflowInput {
+import ntut.csie.sslab.ddd.usecase.Input;
+
+public class CreateMyWorkflowInput implements Input {
     private String boardId;
     private String workflowId;
     private String name;

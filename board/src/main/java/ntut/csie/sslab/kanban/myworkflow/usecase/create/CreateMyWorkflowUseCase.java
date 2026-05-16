@@ -1,18 +1,7 @@
 package ntut.csie.sslab.kanban.myworkflow.usecase.create;
 
+import ntut.csie.sslab.ddd.usecase.cqrs.Command;
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
-import ntut.csie.sslab.kanban.myworkflow.entity.MyWorkflow;
-import ntut.csie.sslab.kanban.myworkflow.usecase.MyWorkflowRepository;
 
-public class CreateMyWorkflowUseCase {
-    private final MyWorkflowRepository repository;
-    public CreateMyWorkflowUseCase(MyWorkflowRepository repository) {
-        this.repository = repository;
-    }
-
-    public CqrsOutput execute(CreateMyWorkflowInput input) {
-        MyWorkflow myWorkflow = new MyWorkflow(input.getBoardId(), input.getWorkflowId(), input.getName());
-        repository.save(myWorkflow);
-        return CqrsOutput.create().setId(myWorkflow.getWorkflowId());
-    }
+public interface CreateMyWorkflowUseCase extends Command<CreateMyWorkflowInput, CqrsOutput> {
 }

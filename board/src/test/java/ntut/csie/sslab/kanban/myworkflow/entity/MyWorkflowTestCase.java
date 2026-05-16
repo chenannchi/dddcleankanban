@@ -1,9 +1,10 @@
 package ntut.csie.sslab.kanban.myworkflow.entity;
 
-import ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create.CreateMyWorkflowInput;
+import ntut.csie.sslab.kanban.myworkflow.entity.event.MyWorkflowCreated;
 import org.junit.Test;
 
-import static org.skyscreamer.jsonassert.JSONAssert.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 
 public class MyWorkflowTestCase {
     @Test

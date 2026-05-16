@@ -1,10 +1,16 @@
 package ntut.csie.sslab.kanban.myworkflow.entity;
 
-public class MyWorkflow {
+import ntut.csie.sslab.ddd.model.AggregateRoot;
+
+import java.util.List;
+
+public class MyWorkflow extends AggregateRoot<String> {
     private String boardId;
     private String workflowId;
     private String name;
+
     public MyWorkflow(String boardId, String workflowId, String name) {
+        super(workflowId);
         this.boardId = boardId;
         this.workflowId = workflowId;
         this.name = name;
@@ -25,4 +31,5 @@ public class MyWorkflow {
     public void setName(String name) {
         this.name = name;
     }
+
 }

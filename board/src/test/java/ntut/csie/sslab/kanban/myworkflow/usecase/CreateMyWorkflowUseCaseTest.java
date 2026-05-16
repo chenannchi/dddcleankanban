@@ -4,12 +4,14 @@ import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myworkflow.entity.MyWorkflow;
 import ntut.csie.sslab.kanban.myworkflow.usecase.create.CreateMyWorkflowInput;
 import ntut.csie.sslab.kanban.myworkflow.usecase.create.CreateMyWorkflowUseCase;
+
+
 import org.junit.jupiter.api.Test;
 
 import java.util.UUID;
 
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.springframework.test.util.AssertionErrors.assertTrue;
 
 public class CreateMyWorkflowUseCaseTest {
     @Test

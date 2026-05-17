@@ -35,7 +35,7 @@ public class CreateMyWorkflowServiceTest {
 
         assertNotNull(output.getId());
         assertTrue(repository.findById(output.getId()).isPresent());
-        assertEquals(1, fakeListener.counter());
+        assertEquals(1, fakeListener.counter);
     }
 
     public class FakeListener {

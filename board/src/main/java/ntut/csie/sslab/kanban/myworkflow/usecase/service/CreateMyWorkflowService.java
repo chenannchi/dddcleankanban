@@ -17,6 +17,7 @@ public class CreateMyWorkflowService {
     public CqrsOutput execute(CreateMyWorkflowInput input) {
         MyWorkflow myWorkflow = new MyWorkflow(input.getBoardId(), input.getWorkflowId(), input.getName());
         repository.save(myWorkflow);
+        domainEventBus.postAll(myWorkflow);
         return CqrsOutput.create().setId(myWorkflow.getWorkflowId());
     }
 }

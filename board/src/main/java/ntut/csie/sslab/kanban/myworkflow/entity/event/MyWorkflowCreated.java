@@ -8,7 +8,7 @@ public class MyWorkflowCreated extends DomainEvent {
     private String name;
     private String boardId;
 
-    public MyWorkflowCreated(String workflowId, String name, String boardId) {
+    public MyWorkflowCreated(String boardId, String workflowId, String name) {
         super(DateProvider.now());
         this.workflowId = workflowId;
         this.name = name;

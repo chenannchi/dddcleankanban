@@ -6,10 +6,10 @@ import ntut.csie.sslab.ddd.usecase.DomainEventBus;
 import ntut.csie.sslab.ddd.usecase.cqrs.CqrsOutput;
 import ntut.csie.sslab.kanban.myworkflow.entity.event.MyWorkflowCreated;
 import ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create.CreateMyWorkflowInput;
-import ntut.csie.sslab.kanban.myworkflow.usecase.service.CreateMyWorkflowService;
-
-
 import ntut.csie.sslab.kanban.myworkflow.adapter.out.repository.MyWorkflowInMemoryRepository;
+import ntut.csie.sslab.kanban.myworkflow.usecase.port.out.MyWorkflowRepository;
+import ntut.csie.sslab.kanban.myworkflow.usecase.service.CreateMyWorkflowService;
+import ntut.csie.sslab.kanban.myworkflow.usecase.port.in.create.CreateMyWorkflowUseCase;
 import org.junit.jupiter.api.Test;
 
 import java.util.UUID;
@@ -22,10 +22,8 @@ public class CreateMyWorkflowServiceTest {
         DomainEventBus domainEventBus = new GoogleEventBusAdapter();
         FakeListener fakeListener = new FakeListener();
         domainEventBus.register(fakeListener);
-
-
-        MyWorkflowInMemoryRepository repository = new MyWorkflowInMemoryRepository();
-        CreateMyWorkflowService createMyWorkflowService = new CreateMyWorkflowService(repository, domainEventBus);
+        MyWorkflowRepository repository = new MyWorkflowInMemoryRepository();
+        CreateMyWorkflowUseCase createMyWorkflowService = new CreateMyWorkflowService(repository, domainEventBus);
         CreateMyWorkflowInput input = new CreateMyWorkflowInput();
 
         input.setBoardId(UUID.randomUUID().toString());

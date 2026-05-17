@@ -4,11 +4,12 @@ import ntut.csie.sslab.ddd.model.DomainEvent;
 import ntut.csie.sslab.ddd.model.common.DateProvider;
 
 public class MyWorkflowCreated extends DomainEvent {
-    private String workflowId;
-    private String name;
-    private String boardId;
 
-    public MyWorkflowCreated(String boardId, String workflowId, String name) {
+    private final String workflowId;
+    private final String name;
+    private final String boardId;
+
+    public MyWorkflowCreated(String workflowId, String name, String boardId) {
         super(DateProvider.now());
         this.workflowId = workflowId;
         this.name = name;

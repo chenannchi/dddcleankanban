@@ -16,6 +16,7 @@ public class MyWorkflow extends AggregateRoot<String> {
         this.workflowId = workflowId;
         this.name = name;
 
+        //  在建構時，把 domain event 放到 aggregate 裡
         addDomainEvent(new MyWorkflowCreated(boardId, workflowId, name));
     }
 
